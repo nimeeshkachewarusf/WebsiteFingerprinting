@@ -24,15 +24,6 @@ Implements an RBF-kernel SVM with StandardScaler and GridSearchCV for hyperparam
 ### 6. `rf_defended_tuning.py`
 Performs dataset-specific Random Forest hyperparameter optimization on the Walkie-Talkie defended dataset. Compares baseline and tuned models using validation macro F1 and evaluates the selected model on the test set.
 
-### 7. `data_integrity.py`
-Examines all three datasets for invalid timestamps, packet directions, duplicate traces and cross-class traffic ambiguity. Also analyzes matched trace identifiers and estimates packet-count overhead. No machine learning model is trained.
-
-### 8. `confusion_matrix_analysis.py`
-Generates normalized confusion matrices, classification reports and individual predictions for Random Forest and SVM across all three datasets. Uses the previously selected hyperparameters with 123 features.
-
-### 9. `visualizations.py`
-Generates comparative graphs for model performance, feature engineering, hyperparameter tuning, defense effectiveness, timing-independent experiments and traffic ambiguity. Uses previously generated experimental results without additional model training.
-
 ## Datasets
 
 - **Original (`batch`):** 9,000 monitored traffic traces across 100 website classes.
